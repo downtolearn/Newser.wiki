@@ -1,2 +1,2 @@
 Welcome to the Newser wiki!
-![newser](https://github.com/downtolearn/Newser/blob/master/pics/Newser_pic.png)
+![newser](https://github.com/downtolearn/Newser/blob/master/img/NewserPic.png)
